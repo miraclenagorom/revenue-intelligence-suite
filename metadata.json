@@ -1,0 +1,6 @@
+{
+  "name": "Automatic Revenue Calculator",
+  "description": "An interactive, high-fidelity automatic revenue intelligence suite that parses uploaded financial datasets, extracts KPIs, models forecasts, and generates smart reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
